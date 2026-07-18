@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Nutrition Calculator",
+    "slug": "nutrition-calculator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 34,
+            "targetSdkVersion": 34,
+            "minSdkVersion": 24
+          }
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.nutritionalcalculator.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": []
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "description": "Calculate your daily nutritional requirements based on your body weight. Get personalized recommendations for calories, protein, fat, fiber, carbohydrates, and water intake.",
+    "privacy": "https://yourwebsite.com/privacy",
+    "primaryColor": "#007bff"
+  }
+}
